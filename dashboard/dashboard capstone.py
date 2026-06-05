@@ -2,6 +2,7 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
+from pathlib import Path
 from plotly.subplots import make_subplots
 
 st.set_page_config(
@@ -77,7 +78,7 @@ body { background: #f1f5f9 !important; }
 # ── Load Data ────────────────────────────────────────────────────────────────
 @st.cache_data
 def load_data():
-    df = pd.read_csv("hasil_clustering_finansial_IDR_3.csv")
+    df = df = pd.read_csv(Path(__file__).parent / "hasil_clustering_finansial_IDR_3.csv")
     return df
 
 df = load_data()
