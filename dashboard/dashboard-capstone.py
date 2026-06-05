@@ -43,10 +43,10 @@ st.markdown("""
     margin-bottom: 6px;
 }
 .metric-card .value {
-    font-size: 1.75rem;
+    font-size: 1.25rem;
     font-weight: 800;
     color: #0f172a;
-    line-height: 1.1;
+    line-height: 1.2;
 }
 .metric-card .sub {
     font-size: 0.78rem;
