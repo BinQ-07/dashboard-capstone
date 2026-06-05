@@ -77,7 +77,7 @@ body { background: #f1f5f9 !important; }
 # ── Load Data ────────────────────────────────────────────────────────────────
 @st.cache_data
 def load_data():
-    df = pd.read_csv("hasil_clustering_finansial_IDR__3_.csv")
+    df = pd.read_csv("hasil_clustering_finansial_IDR_3.csv")
     return df
 
 df = load_data()
