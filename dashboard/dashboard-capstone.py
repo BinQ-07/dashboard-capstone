@@ -78,7 +78,7 @@ body { background: #f1f5f9 !important; }
 # ── Load Data ────────────────────────────────────────────────────────────────
 @st.cache_data
 def load_data():
-    df = df = pd.read_csv(Path(__file__).parent / "hasil_clustering_finansial_IDR_3.csv")
+    df = df = pd.read_csv("https://github.com/BinQ-07/dashboard-capstone/blob/main/data/hasil_clustering_finansial_IDR.csv?raw=true")
     return df
 
 df = load_data()
